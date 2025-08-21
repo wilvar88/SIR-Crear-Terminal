@@ -28,9 +28,9 @@ window.BUTTONS = [
   { x: 95, y: 95, label: "Manual", href: "manuales/MANUAL SIR EQUIPOS.pdf", target: "blank", variant: "ghost" },
   {
     x: 82.9, y: 95, // Menu SIR
-    label: "Menu SIR",
-    href: "https://wilvar88.github.io/SIR-Men-ABT/",
-    target: "blank",
+    label: "Equipos",
+    href: "https://wilvar88.github.io/SIR-Gesti-n-de-Equipos/",
+    target: "self",
     // Si quieres totalmente transparente, puedes usar la variante 'transparent'
     // (ojo: pone background transparente con !important)
     variant: "transparent",
